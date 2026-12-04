@@ -126,6 +126,11 @@ Each processing path maintains its corresponding log to support complaint tracki
 ![Logging and Notifications](screenshots/new-complaint-path.png.png)
 
 The validation part screenshot:
+
+
+
+
+
 ![Data Validation](screenshots/validation.png)
 ## Technology Stack
 
