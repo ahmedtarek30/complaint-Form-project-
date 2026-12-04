@@ -41,7 +41,7 @@ By combining traditional business rules with AI-based analysis, the system disti
 
 The workflow is organized into separate processing sections to handle different complaint scenarios.
 
-![Workflow Overview](screenshots/workflow-overview.png)
+![Workflow Overview](screenshots/workflow-overview.png.png)
 
 ## Business Logic
 
@@ -80,7 +80,7 @@ For example, two complaints about a duplicate payment may represent the same iss
 
 This approach avoids relying only on matching customer information to determine whether a complaint is duplicated.
 
-![AI Duplicate Detection](screenshots/duplicate-detection.png)
+![AI Duplicate Detection](screenshots/duplicate-complaint-path.png.png)
 
 ### 3. Complaint Classification & Department Routing
 
@@ -100,7 +100,7 @@ The workflow identifies high-priority complaints based on its configured busines
 
 High-priority complaints are flagged and management is notified to ensure that urgent cases receive additional attention.
 
-![Priority Handling](screenshots/priority-handling.png)
+![Priority Handling](screenshots/high-priority-path.png.png)
 
 ### 5. Duplicate Handling & Escalation
 
@@ -123,8 +123,10 @@ Gmail sends separate automated notifications to:
 
 Each processing path maintains its corresponding log to support complaint tracking and follow-up.
 
-![Logging and Notifications](screenshots/logging-notifications.png)
+![Logging and Notifications](screenshots/new-complaint-path.png.png)
 
+The validation part screenshot:
+![Data Validation](screenshots/validation.png)
 ## Technology Stack
 
 - **n8n:** Workflow automation and orchestration.
